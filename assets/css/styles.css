@@ -1,0 +1,18 @@
+
+:root {
+  --bg: #F7F7F7;
+  --accent: #2E8B57;
+  --accent2: #FFD700;
+  --brown: #8B4513;
+  --txt: #333333;
+  --txt2: #666666;
+}
+body { background: var(--bg); color: var(--txt); font-family: 'Montserrat', system-ui, -apple-system, sans-serif; }
+.playfair { font-family: 'Playfair Display', serif; color: var(--brown); }
+a { color: var(--accent); }
+.btn-success, .text-bg-success { background-color: var(--accent)!important; border-color: var(--accent)!important; }
+.hero { background: linear-gradient(0deg, rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://picsum.photos/seed/paper/1200/400'); background-size: cover; }
+.card-product { transition: transform .1s; }
+.card-product:hover { transform: translateY(-2px); }
+.small-muted { color: var(--txt2); }
+.badge-offer { background: var(--accent2); color: #222; }
